@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 
 export _JSON_C_STRERROR_ENABLE=1
 

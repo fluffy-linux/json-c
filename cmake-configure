@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/sw/bash/bin/bash
 
 # Wrapper around cmake to emulate useful options
 # from the previous autoconf-based configure script.

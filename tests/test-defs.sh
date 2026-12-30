@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 
 if [ ! -z "$JSONC_TEST_TRACE" ] ; then
 	VERBOSE=1
